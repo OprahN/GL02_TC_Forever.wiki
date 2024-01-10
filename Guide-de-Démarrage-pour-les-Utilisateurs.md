@@ -9,7 +9,7 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 *Exécutez'npm install' pour installer Node.js .
 *Tapez 'node -v' pour vérifier que Node.js est bien installé. Cela devrait afficher la version de Node.js.
 
-## Lancement de GIFT
+## Utilisation 
 1. Ouvrez votre terminal ou invite de commande.
 2. Naviguez vers le dossier où GIFT est installé.
 3. Lancez GIFT en exécutant la commande `node main.js`
@@ -28,10 +28,27 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 ###Comparer les examens 
 
 ###Créer un Vcard 
+    Après avoir sélectionné ce module 
+    Entrer les données suivantes : 
+          1. prénom
+          2. nom
+          3. nom de l'établissement
+          4. le poste
+          5. le numéro de téléphone
+          6. le numéro de rue 
+          7. le nom de la rue 
+          8. le code postale 
+          9. la ville
+
+     Une fois toutes les informations entrées le fichier Vcard sera générer et son chemin d'accès sera communiqué
+
+### Rechercher un Vcard 
+     **(Non fonctionnel)** Après avoir sélectionné ce module, entrée le nom et prénom de la personne recherché et obtenez le chemin d'accès vers le fichier 
+      Vcard 
 
 ### Sortir du programme
 
-    Après avoir sélectionner ce module, le programme s'arrête  
+    Après avoir sélectionné ce module, le programme s'arrête  
 
 
 
