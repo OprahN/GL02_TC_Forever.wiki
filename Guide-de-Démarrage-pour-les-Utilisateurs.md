@@ -1,5 +1,6 @@
 
 # Guide de Démarrage pour les Utilisateurs 
+
 ## Introduction :
 GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et questions au format GIFT. 
 
@@ -42,6 +43,7 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 ### Simuler un test 
 
 ### Voir les profils d'examens 
+
 (Visualisation vega-lite non fonctionnelle) 
   1. Sélectionner le test souhaité 
   2. le profil de l'examen textuelle sera donné 
@@ -72,7 +74,7 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 
 ### Rechercher un Vcard 
 
-     (Non fonctionnel) Après avoir sélectionné ce module, entrée le nom et prénom de la personne recherché et obtenez le chemin d'accès vers le fichier 
+     (Non fonctionnelle)Après avoir sélectionné ce module, entrée le nom et prénom de la personne recherché et obtenez le chemin d'accès vers le fichier 
       Vcard 
 
 ### Sortir du programme
