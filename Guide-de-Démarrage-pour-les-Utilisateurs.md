@@ -19,15 +19,20 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 ***Chercher une question 
 
 
-*** Créer un test 
+### Créer un test 
 
-*** Simuler un test 
+### Simuler un test 
 
-*** Voir les profils d'examens 
+### Voir les profils d'examens 
 
-***Comparer les examens 
+###Comparer les examens 
 
-***Créer un Vcard 
+###Créer un Vcard 
+
+### Sortir du programme
+
+    Après avoir sélectionner ce module, le programme s'arrête  
+
 
 
 
