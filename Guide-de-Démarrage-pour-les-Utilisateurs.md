@@ -12,11 +12,12 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 ## Utilisation 
 1. Ouvrez votre terminal ou invite de commande.
 2. Naviguez vers le dossier où GIFT est installé.
-3. Lancez GIFT en exécutant la commande `node main.js`
+3. Lancez GIFT en exécutant la commande `node ./main.js`
 
 1. **Choix du Module :**
    - Utilisez les instructions à l'écran pour choisir le module que vous souhaitez utiliser (par exemple, création de tests, gestion des vCards).
-***Chercher une question 
+
+###Chercher une question 
 
 
 ### Créer un test 
@@ -26,6 +27,7 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 ### Voir les profils d'examens 
 
 ###Comparer les examens 
+    Choisissez dans un premier premier test que vous souhaitez comparer, 
 
 ###Créer un Vcard 
     Après avoir sélectionné ce module 
@@ -43,7 +45,7 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
      Une fois toutes les informations entrées le fichier Vcard sera générer et son chemin d'accès sera communiqué
 
 ### Rechercher un Vcard 
-     **(Non fonctionnel)** Après avoir sélectionné ce module, entrée le nom et prénom de la personne recherché et obtenez le chemin d'accès vers le fichier 
+     (Non fonctionnel) Après avoir sélectionné ce module, entrée le nom et prénom de la personne recherché et obtenez le chemin d'accès vers le fichier 
       Vcard 
 
 ### Sortir du programme
