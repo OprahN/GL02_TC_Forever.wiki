@@ -8,7 +8,7 @@ nouveaux moyens d'évaluation par l'informatique, le SRYEM propose l'emploi du f
 ([Utilisation du format GIFT]) pour la gestion et la préparation de tests et examens en ligne.
 
 ## Guides
- [**Guide de démarrage utilisateur **]
+ [**Guide de démarrage utilisateur**](https://github.com/OprahN/GL02_TC_Forever/wiki/Guide-de-D%C3%A9marrage-pour-les-Utilisateurs)
   - Illustration des principales fonctions du logiciel.
 - [**Guide de maintenance**]
   - Description de l’organisation du programme ainsi que ses pistes d’évolution à moyen terme.
