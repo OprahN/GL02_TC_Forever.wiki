@@ -44,9 +44,10 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
 
 ### Voir les profils d'examens 
 
-(Visualisation vega-lite non fonctionnelle) 
+
   1. Sélectionner le test souhaité 
-  2. le profil de l'examen textuelle sera donné 
+  2. Répondez au questions du test 
+  2. le profil de l'examen textuelle sera donné détaillant les réponses correctes et le score de l'examen
 
 ### Comparer les examens 
 
@@ -56,7 +57,7 @@ GIFT est un utilitaire interactif pour créer, gérer et analyser des tests et q
     3. Une comparaison entre les deux examens devrait être faite
 
 
-###Créer un Vcard 
+### Créer un Vcard 
 
     Après avoir sélectionné ce module 
     Entrer les données suivantes : 
